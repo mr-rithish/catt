@@ -5,7 +5,7 @@
 [![Backend](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://github.com/mr-rithish/zatt)
 [![Hosted backend](https://img.shields.io/badge/API-Azure%20App%20Service-0078d4?style=flat-square&logo=microsoftazure&logoColor=white)](https://vce-ckdjcdajdfgedhcm.centralindia-01.azurewebsites.net/docs)
 
-**VCE75** is a full-stack student attendance companion for Vardhaman College of Engineering students. It combines a fast attendance and bunk planner with an ERP-powered attendance dashboard, subject-wise analytics, target-attendance calculations, and a credit-weighted GPA calculator.
+**VCE75** is a full-stack student attendance companion for Vasavi College of Engineering students. It combines a fast attendance and bunk planner with an ERP-powered attendance dashboard, subject-wise analytics, target-attendance calculations, and a credit-weighted GPA calculator.
 
 ---
 
